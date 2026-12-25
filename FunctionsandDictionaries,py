@@ -1,0 +1,14 @@
+# A function is a reusable block of code that performs a specific task.
+# It helps reduce repetition and makes a program easier to understand.
+# Example:
+def greet(name):
+    return "Hello, " + name
+
+print(greet("Dhrumil"))
+
+# A dictionary stores data in key-value pairs.
+# Each key is unique and is used to access its value.
+# Example:
+student = {"name": "Dhrumil", "age": 20}
+print(student["name"])
+print(student["age"])
